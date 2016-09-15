@@ -1,4 +1,4 @@
-# Welcome to the HDDS[HumanDiseaseDiagnosticSystem] 
+
 
 ***
 
@@ -6,18 +6,18 @@
 
 
 
-## Patient Registration: If a Patient is a new user, he or she fills personal information or details and uses Username and Password as user credentials for authentication and verification.
+**Patient Registration**: If a Patient is a new user, he or she fills personal information or details and uses Username and Password as user credentials for authentication and verification.
 
-## Patient login: If the Patient (user) has Account, then he or she just logs in into the System.
+**Patient login**: If the Patient (user) has Account, then he or she just logs in into the System.
 
-## View Details: The System Administrator can view details or user activities in the System. Doctor can also view Patient’s information and Patients can only authorize information about Doctor.
+**View Details**: The System Administrator can view details or user activities in the System. Doctor can also view Patient’s information and Patients can only authorize information about Doctor.
 
-## Feedback: Patients gives feedback and this is reported to the System Administrator.
+**Feedback**: Patients gives feedback and this is reported to the System Administrator.
 
-## Administrator Roles: Add, Delete and update the System that is to say;
+**Administrator Roles**: Add, Delete and update the System that is to say;
 (Add_Doctor & Remove_Doctor, Add_Disease Signs & Symptoms).
 
-## Disease Diagnosis: Patient, specify the signs and symptoms caused due to his or her illness. Therefore; the System associate the already entered signs and symptoms with those in the database and it processes the disease basing on Patient's specific signs and symptoms entered.
+**Disease Diagnosis**: Patient, specify the signs and symptoms caused due to his or her illness. Therefore; the System associate the already entered signs and symptoms with those in the database and it processes the disease basing on Patient's specific signs and symptoms entered.
 
 ***
 # Advantages of the System
